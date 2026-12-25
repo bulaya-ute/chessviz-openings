@@ -1,0 +1,325 @@
+[Event "ChessViz repertoire"]
+[Opening "Danish Gambit"]
+[Family "Danish Gambit"]
+[Kind "repertoire"]
+[Side "White"]
+[Level "core"]
+[Added "2026-12-25"]
+[ECO "C21"]
+[Tags "e4, e5, open game, gambit, tactics, traps, attack"]
+[Moves "e4 e5 d4 exd4 c3 dxc3 Bc4 cxb2 Bxb2"]
+[Summary "White answers 1...e5 with 2.d4 and gives up two pawns to put both bishops on open diagonals by move five. It is easy to learn and full of traps. With best play Black can give a pawn back and keep a small edge, so win the game before the ending."]
+[Result "*"]
+
+1. e4 {Take the center and free the queen and the light bishop. Both will be busy very soon.}
+1... e5
+2. d4 {Hit e5 at once. We want open lines, and we are ready to pay for them.}
+2... exd4
+(2... d6 {Black holds e5 instead of taking.}
+3. Nf3 {Now we attack e5 twice. We have reached a normal Philidor with a good center.}
+3... exd4
+4. Nxd4 {A strong knight in the middle and more space.}
+4... Nf6
+5. Nc3 {[%line "Declined: 2...d6 3.Nf3"] [%end "You are a little better. Your knight on d4 and pawn on e4 give you more space, and nothing was given up for it."] We are a little better. Develop with Be2 and castle, or go for Be3, Qd2 and long castling.})
+(2... Nc6 {It guards e5 but blocks the c-pawn.}
+3. d5 {Push at the knight and take space. Black loses time.}
+3... Nce7
+4. Nf3 {Attack e5, which has just lost its guard.}
+4... Ng6
+5. h4 {[%line "Declined: 2...Nc6 3.d5"] [%end "You are better. You own the center, and Black has moved the same knight three times in four moves."] Chase the knight again. If it is allowed, h5 comes next. We are better, with more space and easy moves.})
+3. c3 {The Danish Gambit. Black may take a pawn, and then another one.}
+3... dxc3
+(3... d5 {The most solid answer. Black does not want our presents.}
+4. exd5 {Take, and let the queen come out early.}
+4... Qxd5
+5. cxd4 {A free game with open lines. The pawn on d4 stands alone, but it takes good squares.}
+5... Nc6
+6. Nf3 {Guard the d4 pawn and bring the knight to its best square.}
+6... Bg4
+7. Be2 {Break the pin. The bishop is ready to take back on f3.}
+7... Bxf3
+8. Bxf3 {With an attack on the queen. The d4 pawn is safe thanks to a trick on c6.}
+8... Bb4+
+(8... Qxd4 {The pawn looks free.}
+9. Bxc6+ {Here is the trick. The bishop leaves with check and our queen now faces hers.}
+9... bxc6
+10. Qxd4 {[%line "Declined: 3...d5 8...Qxd4 loses the queen"] [%end "You are winning. Black took one pawn and lost the queen. Finish your development and trade pieces."] One pawn cost Black the queen. Never take the d4 pawn before you have looked down the d-file.})
+9. Nc3 {Block the check. Our bishop on f3 still attacks the queen, so she has to move.}
+9... Qc4 {This stops us from castling.}
+10. Qb3 {Offer a queen trade. It opens the a-file for our rook.}
+10... Qxb3
+11. axb3 {The pawns are doubled, but the rook on a1 is in play without moving.}
+11... Nge7
+12. O-O {[%line "Declined: 3...d5 and an equal ending"] [%end "The game is level. This is what good players choose against the Danish. You have two bishops, and d4 needs some care."] A level game. We have both bishops on an open board, and Black will press on d4. Be3 guards it.})
+(3... d3 {Black gives the pawn back at once.}
+4. Bxd3 {Thank you. We have a big center and the bishop is already out.}
+4... Nc6
+5. Nf3 {Develop and stop ...Ne5 and ...Qh4 ideas.}
+5... d6
+6. O-O {[%line "Declined: 3...d3 gives us a free center"] [%end "You are better without giving up anything. You have more space and quicker development, so play in the center."] We are better: more space and easy play. Continue with Re1 and Nbd2, and push f4 or e5 when it helps.})
+4. Bc4 {Offer the second pawn too. The bishop already looks at f7, the weakest point in Black's camp.}
+4... cxb2
+(4... Nf6 {Black is happy with one pawn and develops.}
+5. Nxc3 {Take the pawn back with a developing move. Now only one pawn is missing.}
+5... Bb4
+6. e5 {Push at the knight before Black castles.}
+6... d5 {A clever answer: both sides have a piece under attack.}
+7. exf6 {Take the knight and let the bishop go.}
+7... dxc4
+8. Qxd8+ {Trade queens with check. The king loses the right to castle.}
+8... Kxd8
+9. fxg7 {Now the pawn hits the rook on h8.}
+9... Rg8
+10. Bg5+ {[%line "One Pawn Only: 4...Nf6 5...Bb4 6.e5"] [%end "You are better. Material is about even, but your pawn on g7 is on the seventh rank and Black's king is in check."] A check with tempo. Material is level, but our pawn on g7 ties up a rook. Castle long and go after the king.})
+(4... Nc6
+5. Nxc3 {The pawn is ours again and the knight is on its best square.}
+5... Nf6
+6. Nf3 {Develop and get ready to castle.}
+6... d6
+7. Qb3 {The familiar pressure against f7. Black has to answer it.}
+7... Na5 {It forks our queen and bishop, but the knight is loose on a5.}
+8. Bxf7+ {Move the bishop with check and take a pawn on the way.}
+8... Ke7
+9. Qa3 {Step away and keep an eye on the knight on a5.}
+9... Kxf7
+10. Qxa5 {[%line "One Pawn Only: 4...Nc6 7...Na5 is a mistake"] [%end "You are better. The pawns are level, Black's king has lost the right to castle, and your queen is active on a5."] We have the piece back. The pawns are level and Black's king has lost the right to castle.})
+5. Bxb2 {Two pawns down, but look at those bishops. One aims at f7, the other down the long diagonal at g7.}
+5... d5 {The best defense. Black gives a pawn back to open lines for the pieces.}
+(5... Nf6
+6. Nc3 {Guard e4 and develop. The e-pawn is ready to run at the knight.}
+6... d5 {Again the best idea: give a pawn to stop the attack.}
+(6... Be7 {It looks solid, but the knight is short of squares.}
+7. e5 {Kick the knight. It has no good square, and on g4 our queen simply takes it.}
+7... Ng8
+8. Qg4 {[%line "Accepted, 5...Nf6: 6...Be7 runs into 7.e5"] [%end "You are winning, even two pawns down. Black's pieces are almost all at home, and g7 is hard to defend."] Go for g7. Black has moved the knight back home and we have four pieces ready to play. Nf3 and castling come next.})
+(6... Bc5 {Aiming at f2.}
+7. e5 {Same idea as always: push at the knight.}
+7... Ng4 {Two pieces look at f2, but there is a small problem.}
+8. Qxg4 {[%line "Accepted, 5...Nf6: 6...Bc5 7...Ng4 hangs a knight"] [%end "You are winning. You have a knight for two pawns, and your attack has not even started yet."] Nobody was guarding g4. Always check for free pieces before you look for anything clever.})
+7. Bxd5 {Take with the bishop. After exd5 our own pawn would shut it out.}
+7... Nxd5
+8. exd5 {Take back. The pawn on d5 gives us space, and the long diagonal is still ours.}
+8... Bd6
+9. Nge2 {Get ready to castle. The knight can go to g3 and look for f5.}
+9... O-O
+10. O-O {[%line "Accepted, 5...Nf6: best play is a pawn up for Black"] [%end "Black is a little better: a pawn up with both bishops. That is the price of the gambit against good play. Keep the queens on and attack."] Black has an extra pawn and two good bishops. Our chances are space and activity: Ng3, Ne4 and the queen to the kingside.})
+(5... Bb4+
+6. Nc3 {Develop and block. If Black takes, the queen or the bishop comes to c3 with pressure on g7.}
+6... Nf6
+(6... d6 {Too slow.}
+7. Qb3 {Two targets at once: the bishop on b4 and the pawn on f7.}
+7... Bxc3+
+8. Bxc3 {Take with the bishop, so that the queen keeps looking at f7. Now g7 is under fire as well.}
+8... Nh6 {It guards f7 but not g7.}
+9. Bxg7 {[%line "Accepted, 5...Bb4+: 6...d6 and a double attack"] [%end "You are winning. Your bishop hits a rook and a knight, and Black can only save one of them."] The bishop hits the rook and the knight on h6 together. One of them has to go.})
+7. Qb3 {Hit the bishop on b4 and add a second attacker against f7.}
+7... Bxc3+
+8. Qxc3 {Queen in front, bishop behind, both looking at g7. Keep that mate in mind.}
+8... O-O
+(8... Nxe4 {Greedy. It attacks our queen, but the way to g7 is open now.}
+9. Bxf7+ {Start with the check. If the king takes, the queen takes g7 with check too.}
+9... Kf8
+(9... Kxf7
+10. Qxg7+ {Check, and the rook on h8 is next.}
+10... Ke8
+11. Qxh8+ {[%line "Accepted, 5...Bb4+: 8...Nxe4 9...Kxf7 costs a rook"] [%end "You are winning. You have a rook for a knight, and Black's king is still running from your queen."] A whole rook, with check. The knight on e4 is loose as well. Trade queens when you can and win the ending.})
+10. Qxg7+ {In we go. The king can only step up to e7.}
+10... Ke7
+11. Bc4+ {A discovered check. The bishop steps aside and the queen looks along the seventh rank.}
+11... Kd6
+12. Qe5+ {Drive it on. The king has only one square.}
+12... Kc6
+13. Qd5+ {Again only one square is left.}
+13... Kb6
+14. Qb5# {[%line "Accepted, 5...Bb4+: 8...Nxe4 9...Kf8 and a king hunt"] [%end "Checkmate on move 14. One greedy pawn on e4 opened the diagonal, and the king was chased all the way to b6."] Mate. The king ran from f8 to b6 and Black's own pawns locked the door.})
+9. Nf3 {Develop, and do not worry about e4. If the knight takes it, our queen mates on g7.}
+9... d6
+10. O-O {The king is safe and all our pieces are free. The e4 pawn is still poisoned for the same reason.}
+10... Nc6
+11. Rad1 {[%line "Accepted, 5...Bb4+: queens and bishops on one diagonal"] [%end "Black is a little better with two extra pawns, but one slip on the long diagonal ends in mate. This is what you paid for."] Black is two pawns up, but our pieces are better placed. Prepare e5 to open the diagonal for the queen and bishop.})
+(5... Nc6
+6. Nf3 {Develop and get ready to castle. From f3 the knight can jump to g5.}
+6... d6
+7. O-O {King to safety first. We are two pawns down, so every move should bring a piece out.}
+7... Nf6
+8. Ng5 {Now f7 is attacked twice and it is hard to guard.}
+8... Be6
+9. Bxe6 {Trade the defender and wreck the pawns in front of the king.}
+9... fxe6
+10. Nxe6 {[%line "Accepted, 5...Nc6 and 5...d6: 8.Ng5 hits f7"] [%end "You are better, though a pawn down. Your knight on e6 is a thorn, and Black's king will not easily find shelter."] A knight in the heart of Black's camp. It hits the queen and the g7 pawn, and the king is stuck in the center.})
+(5... d6 {Solid, but the f8 bishop now has fewer squares.}
+6. Nf3 {Simple development. We watch g5 and e5 and are ready to castle.}
+6... Be7
+(6... Bg4 {A pin that does not hold.}
+7. Bxf7+ {An old friend of a trick. The king has to come out.}
+7... Kxf7
+8. Ne5+ {Check, and the bishop on g4 is attacked twice. If the pawn takes the knight, we take the queen on d8.}
+8... Ke8
+(8... dxe5 {Taking the knight opens the d-file.}
+9. Qxd8 {[%line "Accepted, 5...Nc6 and 5...d6: 8...dxe5 loses the queen"] [%end "You are winning. You gave a bishop and a knight for the queen, and Black's king is out in the open."] The black queen had no guard once the king left e8. That is the whole trick.})
+9. Nxg4 {[%line "Accepted, 5...Nc6 and 5...d6: 6...Bg4 7.Bxf7+"] [%end "You are much better. Black has one extra pawn, but the king has moved and your knight and queen have open lines."] The piece is back and Black's king has lost the right to castle. We are one pawn down with much the better game.})
+7. Qb3 {A double attack against f7. Only awkward moves guard it.}
+7... Nf6
+8. Bxf7+ {Take it with check. The queen guards the bishop, so the king cannot take back.}
+8... Kf8
+9. O-O {[%line "Accepted, 5...Nc6 and 5...d6: 6...Be7 7.Qb3"] [%end "You are a pawn down but clearly ahead in the attack. Black cannot castle, and your bishop on f7 is a real nuisance."] Black cannot castle any more and the rook on h8 will be hard to bring out. We are only one pawn down with a strong attack.})
+(5... Qg5 {Hitting g2 and hoping we panic.}
+6. Nf3 {Develop with an attack on the queen. Black may have g2.}
+6... Qxg2
+7. Rg1 {The queen has to run, and the open g-file is ours.}
+7... Qh3
+8. Bxf7+ {If the king takes, Ng5 is check and wins the queen on h3.}
+8... Kd8
+(8... Kxf7
+9. Ng5+ {The fork we were waiting for: king and queen.}
+9... Ke8
+10. Nxh3 {[%line "Accepted, Queen Moves: 5...Qg5 8...Kxf7 9.Ng5+"] [%end "You are winning with a queen for a bishop. The pawn on g2 was the most expensive one on the board."] That was a costly pawn on g2. We have a queen for a bishop.})
+9. Rxg7 {A rook for the bishop that guards the kingside. The long diagonal does the rest.}
+9... Bxg7
+10. Bxg7 {[%line "Accepted, Queen Moves: 5...Qg5 6...Qxg2 is a trap"] [%end "You are winning. The rook on h8 cannot get away, so your material comes back, and Black's king has no shelter."] The rook on h8 has nowhere to go, so we win it back. Black's king and queen are both in trouble.})
+6. Bxd5 {Take with the bishop and keep looking at f7. Now only one pawn is missing.}
+6... Nf6 {It hits the bishop, but there is a surprise.}
+(6... Bb4+ {A useful check first, so that the f7 trick no longer works.}
+7. Nc3 {Block the check and develop. Now we threaten to check on a4 and pick up the bishop.}
+7... Bxc3+
+(7... Nf6 {Natural, but it misses a check.}
+8. Qa4+ {Check, and the bishop on b4 is attacked as well. Black has to block and save it in one move.}
+8... c6
+(8... Nc6 {It seems to guard everything.}
+9. Bxc6+ {Remove the knight that guards b4. This comes with check, so Black has no time.}
+9... bxc6
+10. Qxb4 {[%line "Accepted, 5...d5: 8...Nc6 drops a piece"] [%end "You are winning. You have an extra knight for one pawn, and Black still has to find a safe place for the king."] A clean extra piece, and Black has only one extra pawn for it. Get castled and enjoy it.})
+9. Bxf7+ {First give the bishop with check. The king has to come out.}
+9... Kxf7
+10. Qxb4 {Now collect the other bishop. The pawns are level again and Black's king cannot castle.}
+10... Re8
+11. Nf3 {Develop. A check on g5 or e5 is coming.}
+11... Kg8
+12. O-O {[%line "Accepted, 5...d5: 7...Nf6 forgets the check on a4"] [%end "You are better. The gambit pawns are back, and Black's king has been out for a walk while yours is safely castled."] We are a little better. Both sides have five pawns, and our bishop is the better one. Rad1 comes next.})
+8. Bxc3 {Take back and keep the long diagonal. Our dark bishop has no rival any more.}
+8... Nf6
+9. Qf3 {Guard e4 and the bishop on c3 with one move. Next the knight goes to e2 and we can castle.}
+9... O-O
+10. Ne2 {Clear the way to castle. The knight can go to g3 or f4.}
+10... Nxd5
+11. exd5 {Take back. The bishops now stand on opposite colors, and that helps the side that attacks.}
+11... f6
+12. O-O {[%line "Accepted, 5...d5: 6...Bb4+ and level bishops"] [%end "You are a pawn down, but the game is level. Your bishop on c3 has no rival, and Black needs time to finish developing."] Black is a pawn up, but c3 is a fine square for our bishop. Bring a rook to e1 and look for play against the king.})
+7. Bxf7+ {The key trick. The king has to deal with this check, and that leaves the black queen without a guard.}
+7... Kxf7
+(7... Ke7 {Black keeps the queen, but look at the king.}
+8. Qb3 {Keep the queens on. The bishop on f7 is guarded, and the king is stuck in the middle.}
+8... Na6
+9. e5 {Hit the knight and gain space. Every open line helps us.}
+9... Ne4
+10. Ba3+ {[%line "Accepted, 5...d5: 7...Ke7 loses by force"] [%end "You are winning. The pawns are level, all your pieces can join in, and the black king is stuck in the middle."] Check from the other side. The pawns are level, and the black king is stuck among our bishops and queen. Develop with Nf3 next.})
+8. Qxd8 {We have the queen. Black gets it back with the next check, so do not celebrate yet.}
+8... Bb4+ {Check, and the bishop on f8 is out of the way of the rook on h8, which now hits our queen.}
+9. Qd2 {Step back and block the check. The queens come off and we have won back every pawn.}
+9... Bxd2+
+10. Nxd2 {Take back and develop. Count the pawns: five each.}
+10... Re8
+11. Ngf3 {Develop and prepare to castle. A check on e5 is also in the air.}
+11... Kg8
+12. O-O {[%line "Accepted, 5...d5: 7.Bxf7+ wins the queen back"] [%end "The game is level, with five pawns each. This is Black's safest way out, so be happy with your free pieces and play for the open files."] A level ending. Our bishop is strong on the long diagonal. Bring a rook to c1 and put a knight on e5.}
+*
+
+[Event "ChessViz repertoire"]
+[Opening "Danish Gambit"]
+[Family "Danish Gambit"]
+[Kind "repertoire"]
+[Side "White"]
+[Level "mastery"]
+[Added "2026-12-25"]
+[ECO "C21"]
+[Tags "e4, e5, open game, gambit, tactics, traps, attack"]
+[Moves "e4 e5 d4 exd4 c3 dxc3 Bc4 cxb2 Bxb2"]
+[Summary "White answers 1...e5 with 2.d4 and gives up two pawns to put both bishops on open diagonals by move five. It is easy to learn and full of traps. With best play Black can give a pawn back and keep a small edge, so win the game before the ending."]
+[Result "*"]
+
+1. e4 {Take the center and free the queen and the light bishop. Both will be busy very soon.}
+1... e5
+2. d4 {Hit e5 at once. We want open lines, and we are ready to pay for them.}
+2... exd4
+3. c3 {The Danish Gambit. Black may take a pawn, and then another one.}
+3... dxc3
+(3... d5 {The most solid answer. Black does not want our presents.}
+4. exd5 {Take, and let the queen come out early.}
+4... Nf6 {Black prefers to take back with the knight.}
+5. Nf3 {Develop and attack d4 again. There is no rush to hold the d5 pawn.}
+5... Nxd5
+6. Nxd4 {A knight in the center and no weak pawns.}
+6... Be7
+7. Bc4 {Hit the knight on d5 and prepare to castle.}
+7... O-O
+8. O-O {[%line "Declined: 3...d5 4...Nf6 5.Nf3"] [%end "The game is level and quiet. No pawns were given up, both kings are safe, and your pieces have open lines."] A calm and level game. Finish with Nd2 and Re1, and use the open central files.})
+(3... Qe7 {A tricky move that aims at e4.}
+4. cxd4 {Take the center and let Black have e4. The queen will lose time there.}
+4... Qxe4+
+5. Be3 {Block the check with a developing move.}
+5... Bb4+
+6. Nc3 {Block again and develop. The bishop on b4 pins this knight for now.}
+6... Nf6
+7. Nf3 {Keep developing. Black is a pawn up but the queen is in the open.}
+7... O-O
+8. Bd3 {[%line "Declined: 3...Qe7 4.cxd4"] [%end "The game is about level. Black has an extra pawn, but the queen on e4 has to move again and you are well ahead in development."] Hit the queen again. Four pieces are out and we castle next, which is good value for a pawn.})
+(3... Nf6
+4. e5 {Chase the knight, as we would in an Alapin Sicilian.}
+4... Nd5
+5. Qxd4 {Take the pawn back and hit the knight once more.}
+5... Nb6
+6. Nf3 {Guard the e5 pawn and get closer to castling.}
+6... Nc6
+7. Qe4 {[%line "Declined: 3...Nf6 4.e5"] [%end "The game is about level. You have more space with the pawn on e5, and your queen stands well in the center."] A safe central square that also guards e5. The game is level. Continue with Bd3 or Be2 and castle.})
+4. Bc4 {Offer the second pawn too. The bishop already looks at f7, the weakest point in Black's camp.}
+4... cxb2
+(4... Nc6
+5. Nxc3 {The pawn is ours again and the knight is on its best square.}
+5... Nf6
+6. Nf3 {Develop and get ready to castle.}
+6... d6
+7. Qb3 {The familiar pressure against f7. Black has to answer it.}
+7... Qd7 {The right way to guard f7.}
+8. Ng5 {Add one more attacker. Black needs an active answer.}
+8... Ne5
+9. Bb5 {Step out of the knight's reach and hit the queen on d7. Black has to put something in between.}
+9... c6
+10. f4 {[%line "One Pawn Only: 4...Nc6 7...Qd7 8.Ng5"] [%end "The game is about level and very sharp. You are a pawn down, but the black knight and your bishop are both under attack."] Hit the knight in return. Pieces hang on both sides, and the game is about level. Know this position better than your opponent.})
+5. Bxb2 {Two pawns down, but look at those bishops. One aims at f7, the other down the long diagonal at g7.}
+5... d5 {The best defense. Black gives a pawn back to open lines for the pieces.}
+(5... Nc6
+6. Nf3 {Develop and get ready to castle. From f3 the knight can jump to g5.}
+6... d6
+(6... Bb4+
+7. Nc3 {The usual answer to this check. We block it and develop.}
+7... Nf6
+8. Qb3 {Hit b4 and f7 together, as in the lines with an early check.}
+8... O-O
+9. O-O {Now that our king is safe, the knight on c3 is no longer pinned.}
+9... Bxc3
+10. Qxc3 {[%line "Accepted, 5...Nc6 and 5...d6: 6...Bb4+ 7.Nc3"] [%end "Black is a little better with two extra pawns. You have the long diagonal and easy moves, so one mistake can turn the game around."] The queen and bishop share the long diagonal again. Rad1 and e5 are the plan, and ...Nxe4 still allows mate on g7.})
+7. O-O {King to safety first. We are two pawns down, so every move should bring a piece out.}
+7... Be6 {Black trades our best attacker.}
+8. Nbd2 {Guard the bishop, so that a trade brings a knight to c4.}
+8... Bxc4
+9. Nxc4 {A good square. From here the knight looks at e5, d6 and a5.}
+9... Nf6
+10. Qb3 {[%line "Accepted, 5...Nc6 and 5...d6: 7...Be6 trades our bishop"] [%end "You are better, even two pawns down. Your pieces are active, and Black has not castled yet."] Hit b7. When the knight on c4 moves away, the queen looks at f7 as well. Next comes e5 to open the long diagonal.})
+(5... Qe7 {It hits e4 and stops tricks against f7 for now.}
+6. Nc3 {Guard e4 and prepare to jump to d5, right at the queen.}
+6... Nf6
+7. Nge2 {Develop without blocking the f-pawn. Castling comes next.}
+7... d5
+8. Nxd5 {Take with the knight, which also attacks the queen.}
+8... Nxd5
+9. Bxd5 {The bishop takes over on d5 and looks at both b7 and f7.}
+9... c6
+10. O-O {[%line "Accepted, Queen Moves: 5...Qe7 6.Nc3"] [%end "You are a little better, a pawn down. Black's queen blocks the f8 bishop and will soon face your rook on the e-file."] Leave the bishop there. If the pawn takes it, our queen or pawn takes back and a rook on e1 will hit the black queen.})
+6. Bxd5 {Take with the bishop and keep looking at f7. Now only one pawn is missing.}
+6... Nc6
+7. Qb3 {Line up against f7 and look at b7 too. Black has to guard f7 right away.}
+7... Qe7
+8. Nc3 {Develop and guard the bishop once more. The knight may jump to b5.}
+8... Nf6
+9. Nf3 {[%line "Accepted, 5...d5: 6...Nc6 7.Qb3"] [%end "You are a pawn down but a little better. Your pieces come out faster, and Black's queen on e7 is in the way of the f8 bishop."] Let Black take. After 9...Nxd5 10.Nxd5 Qxe4+ we play Kf1, and the knight goes to c7 with check. Castling is next.}
+*
